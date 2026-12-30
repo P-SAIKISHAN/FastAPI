@@ -10,3 +10,4 @@ app = FastAPI()
 @app.get("/user",response_model=User)
 def get_user():
     return {"id": 1, "name": "Sai"}
+
